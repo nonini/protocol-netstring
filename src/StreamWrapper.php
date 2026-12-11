@@ -53,7 +53,7 @@ class StreamWrapper extends AbstractStreamWrapper
         return $this->output->write(strlen($data) . ':' . $data . ',');
     }
 
-    public function end($data = null)
+    public function end($data = null): void
     {
         if ($data !== null) {
             $this->write($data);
